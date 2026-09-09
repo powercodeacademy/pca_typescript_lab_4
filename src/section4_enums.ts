@@ -4,4 +4,13 @@
 // - takes a Direction as an argument
 // - returns a string like "Moving Up"
 
-// Your code here 👇
+enum Direction {
+  Up,
+  Down,
+  Left,
+  Right,
+}
+
+function move(direction: Direction): string {
+  return `Moving ${Direction[direction]}`
+}
