@@ -2,3 +2,7 @@
 // Then create a variable destination of type Point and assign it [0, 0]
 
 // Your code here 👇
+
+type Point = [number, number];
+
+let destination: Point = [10, 20];

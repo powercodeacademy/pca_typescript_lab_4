@@ -3,3 +3,23 @@
 // Add a comment explaining when you might use one over the other
 
 // Your code here 👇
+
+interface ShapeInterface {
+  width: number
+  height: number
+}
+
+type ShapeType = {
+  width: number
+  height: number
+}
+
+let shapeA: ShapeInterface = {
+  width: 10,
+  height: 10
+}
+
+let shapeB: ShapeType = {
+  width: 15,
+  height: 20
+}

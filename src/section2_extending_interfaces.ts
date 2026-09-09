@@ -7,3 +7,19 @@
 // Finally, create a variable employee1 of type Employee
 
 // Your code here 👇
+
+interface Person {
+  name: string
+  age: number
+}
+interface Employee extends Person { 
+  jobTitle: string
+  department: string
+}
+
+let employee1: Employee = {
+  name: "Liz",
+  age: 31,
+  jobTitle: "PCA student",
+  department: "BT"
+}
