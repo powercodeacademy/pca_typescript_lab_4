@@ -7,3 +7,20 @@
 // Finally, create a variable employee1 of type Employee
 
 // Your code here 👇
+
+interface Person {
+  name: string;
+  age: number;
+}
+
+interface Employee extends Person {
+  jobTitle: string;
+  department: string;
+}
+
+const employee1: Employee = {
+  name: "Thomas",
+  age: 31,
+  jobTitle: "Developer",
+  department: "Engineering"
+};

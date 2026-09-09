@@ -5,3 +5,26 @@
 // - returns a string like "Moving Up"
 
 // Your code here 👇
+
+enum Direction {
+  Up,
+  Down,
+  Left,
+  Right
+}
+
+function move(direction: Direction): string {
+  switch (direction) {
+    case Direction.Up:
+      return "Moving up";
+
+    case Direction.Down:
+      return "Moving down";
+
+    case Direction.Left:
+      return "Moving left";
+
+    case Direction.Right:
+      return "Moving right";
+  }
+}
